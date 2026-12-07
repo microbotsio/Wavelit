@@ -1,5 +1,0 @@
-{
-   "version":"1.0.0",
-   "description":"Initial Software Release",
-   "released":"19 Aug 2026"
-}
