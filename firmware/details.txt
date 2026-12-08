@@ -1,5 +1,0 @@
-{
-   "version":"1.0.1",
-   "description":"Fixes the Auto-On timer and adds swipe-to-dismiss reminders. Updates the alarm animation, digits and default screens, with Auto Fine-Tuning now off by default.",
-   "released":"07 Dec 2026"
-}
