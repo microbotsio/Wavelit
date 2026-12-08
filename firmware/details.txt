@@ -1,0 +1,5 @@
+{
+   "version":"1.0.3",
+   "description":"Selecting a face in the app now wakes Wavelit after shutdown. During calibration, the orange wave animation keeps playing even while you manually tune the flap.",
+   "released":"08 Dec 2026"
+}
