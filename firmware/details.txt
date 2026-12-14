@@ -1,0 +1,5 @@
+{
+   "version":"1.0.4",
+   "description":"Improved the reminder alarm sound, fixed a reminder bug related to auto-shutdown, and enabled shutdown settings to persist after a power cycle.",
+   "released":"14 Dec 2026"
+}
